@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<transformation>
+  <info>
+    <name>ingest_pipeline</name>
+    <description>Simulated PDI Transformation</description>
+  </info>
+  <step>
+    <name>Start</name>
+    <type>Dummy</type>
+  </step>
+  <step>
+    <name>Hadoop Input</name>
+    <type>HadoopFileInputPlugin</type>
+    <description>Read from /user/healthcare/raw</description>
+  </step>
+  <step>
+    <name>Hive Loader</name>
+    <type>TableOutput</type>
+    <description>Load into healthcare_db.patients</description>
+  </step>
+</transformation>
